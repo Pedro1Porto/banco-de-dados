@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 1</title>
+</head>
+<body>
+    <h1>Banco de Dados, Gerenciamento do Banco de dados e Modelagem de dados</h1>
+    <p><i>Modelo Conceitual de Código</i></p>
+    <p><i>Modelo Físico</i></p>
+    <p>Quais etapas serão necessárias, de acordo com levantamento de requisitos do usuário</p>
+
+    <h2>Sistema de Gerenciamento do Banco de Dados</h2>
+    <p><i>Criar, Leitura, Atualização e Deletar</i></p>
+    <p>Conceitos principais para criação de software, todos farão esses 4.</p>
+    <ul>
+        <li>
+            <p>Manipulação de dados</p>
+        </li>
+        <li>
+            <p>Definição de estrutura de dados</p>
+        </li>
+        <li>
+            <p>Segurança contra falhas e acessos não autorizados</p>
+            <p><i>Não será qualquer um que poderá entrar</i></p>
+        </li>
+        <li>
+            <p>Controle de uso compartilhado de dados por diversos usuários</p>
+            <p><i>Gerencia os dados de todo aquele projeto usado por várias pessoas</i></p>
+        </li>
+        <li>
+            <p>Mantém a integridade dos dados</p>
+        </li>
+    </ul>
+    <p>Aplicativos de acesso irão se conectar ao SGDB</p>
+
+    <h2>Sistema SGDB</h2>
+    <p><i>Interação entre usuários com banco de dados, o gerenciamento e aplicações</i></p>
+    <div class="inline" style="display: flex; gap: 2%; padding: 8px; border: 1px solid #000; max-width: fit-content;">
+        <button>Usuários</button>
+        <button>Aplicativo de Acesso</button>
+        <button>SGDB</button>
+        <button>DB</button>
+    </div>
+    <ul>
+        <li>
+            <p>Geralmente quando trabalha-se com Java, já se faz a estrutura para receber as informações dos usuários, porém é necessário a DBA para devidas regras</p>
+            <p>Admnistradores BDA criam e gerenciam a manutenção</p>
+            <p>Também há o Projetista/Desenvolvedor para a modelagem, desenho sobre as conexões das entidades</p>
+        </li>
+        <li>Há os usuários simples, também os desenvolvedores, que o SGDB gerenciará tudo isso</li>
+
+        <li>
+            <div class="tabela" style="display: flex; gap: 2%; border: 1px solid #000; max-width: 40em; margin: 2em 0; flex-wrap: wrap;">
+                <div class="coluna1" style="margin-right: 2em;">
+                    <p>Usuários simples</p>
+                    <button>Programas e Aplicativos</button>
+                </div>
+                <div class="coluna2" style="margin-right: 2em;">
+                    <p>Programadores de Aplicação</p>
+                    <button>Programas e  Aplicativos</button>
+                </div>
+                <div class="coluna3" style="margin-right: 2em;">
+                    <p>Usuários especiais</p>
+                    <button>Consultas</button>
+                </div>
+                <div class="coluna4">
+                    <p>DBA</p>
+                </div>
+
+                <div class="quadrado" style="justify-items: center; padding: 0 11.5em; border: 1px solid #000; max-width: fit-content;">
+                    <p>SGBD</p>
+                    <p><i>Sistema de Gerenciamento de Banco de Dados</i></p>
+                    <p>Banco de Dados</p>
+                </div>
+            </div>
+        </li>
+    </ul>
+    <br>
+    <h2>Controle de Redundância</h2>
+    <ul>
+        <li>Controle de quem acessará</li>
+        <p>Dado é replicado a cada usuário, porém há um sincronismo entre outros, sendo essa uma manipulação de dados</p>
+        <p><i>Caso contário, teria informações duplicadas, excessivas e desnecessárias</i></p>
+
+        <li>SGDB faria que o Departamento de compras, vendas e produtos converssassem com o banco de dados, sem repetições inúteis</li>
+        <p><i>Caso não houvesse, ficaria para cada usuário ter de controlar essas redundâncias</i></p>
+        <p><i>Sendo possível a atualização de diversos dados para vários usuários SIMULTÂNEAMENTE</i></p>
+    </ul>
+
+    <h2>Inconscistência e Redundãncia dos dados</h2>
+    <ul>
+        <li>Um mesmo dado opde estar em mais de um arquivo</li>
+            <p><i>SGDB cuida para que o nome não apareça em vários departamentos</i></p>
+        <li>Quando atualiza-se o nome de um usuário, muda para todos os departamentos logados daquele usuário</li>
+            <p><i>Se não fosse pelo SGDB, teria diversos dados desatualizados, tendo de fazer atualizações manuais em cada departamento</i></p>
+        <li>SGDB cuida para sert todo dado, um só</li>
+            <p><i>Ferramenta de consulta, um acesso não interfirá em outro</i></p>
+    </ul>
+
+    <h2>Isolamento dos dados</h2>
+    <ul>
+        <li>O SGRB nos permite a criação de dados, facilitando a sua manipulação e escrita de novos aplicativos, programas</li>
+    </ul>
+
+    <h2>Tipos de Banco de Dados</h2>
+    <ul>
+        <li>Banco de dados hierárquicos</li>
+        <li>Banco de dados em rede</li>
+        <li>Banco de dados orientado a objetos</li>
+        <li>Banco de dados relacionais</li>
+    </ul>
+
+    <h2>Modelagem do Banco de Dados</h2>
+    <ul>
+        <li>Conceitual</li>
+            <p>Representa a realidade do ambiente, o primeiro passo para modelagem, como será a estrutura, quais as necessidades. <strong> Um diagrama.</strong></p>
+            <ul>
+                <li>Relação dos tipos de produtos com produtos</li>
+            </ul>
+        <li>Lógico</li>
+            <p>Mais detalhado, descrição e tipo dos produtos</p>
+            <ul>
+                <li>Chave primária, dado único de cada usuário</li>
+            </ul>
+        <li>Físico</li>
+            <p>Mão na massa, quando se tem as informações e estruturas do dados, como faremos isso</p>
+            <img src="./modelo fisico.png" alt="tabela do suposto modelo físico" style="width: 100%; max-width: 25em; border-bottom: 3px solid #000;">
+            <br>
+            <img src="./tiposBD.png" alt="Diferença de cada tipo de Banco de Dados" style="width: 100%; max-width: 50em;">
+    </ul>
+
+    <div class="tabela" style="display: inline-flex; gap: 2em;">
+        <div class="linha1">
+            <h3>Estruturados</h3>
+                <p>MYSQL - POSTGREE - SQL SERVER - ORACLE</p>
+                <p>Numeric, Text, Varchar, Bigint, Smallint, Email, Date</p>
+        </div>
+        <div class="linha2">
+            <h3>Semi Estruturados</h3>
+                <p>XML - HTML - JSON</p>
+        </div>
+        <div class="linha3">
+            <h3>Não Estruturados</h3>
+                <p>VÍDEOS - FOTOS - ÁUDIOS</p>
+                    <P><i>IA armazena dados não estruturados, por isso que consegue analizar fotos, audios etc</i></P>
+        </div>
+    </div>
+
+</body>
+</html>
